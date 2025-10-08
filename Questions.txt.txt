@@ -1,0 +1,12 @@
+1. I'm not entirely certain on how long it took me to "complete" this assignment, but I would guess 6-8 hours.
+
+2. I looked through W3Schools, Stackoverflow, Geeksforgeeks and probably more.
+
+3. I asked Kevin Green for a little guidance.
+
+4. I didn't ask any questions to instructors, although I probably should have. I'm a bit behind on Java so I've been having a little trouble.
+
+5. This was pretty difficult for me, I'm behind in class so I really had to cherrypick what I learned to do this so my knowledge probably has some gaps.
+In doing similar problems, with ample time, I should be fine but not without mistakes.
+
+This assignment is already late and I don't understand what is being asked in the final problem, so I have omitted it.
